@@ -1,6 +1,6 @@
 /* styles-light.css */
 
- { /* Reset the space of the webpage */
+* { /* Reset the space of the webpage */
    margin: 0px;
    padding: 0px;
 }
@@ -193,3 +193,10 @@ hr {
 
 video {
   z-index: 1; 
+}
+
+button{
+  cursor: pointer;
+  border: 1px solid #555;
+  text-align: center;
+}
