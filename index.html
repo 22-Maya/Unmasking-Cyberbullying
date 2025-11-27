@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Fighting Cyberbullying</title>
+    <meta charset="utf-8" />
+	  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+	  <!-- link the webpage's stylesheet -->
+    <link id="mainStylesheet" rel="stylesheet" href="styles-dark.css">
+
+	  <!-- link the webpage's JavaScript file -->
+    <script src="/script.js" defer></script>
+    <script>
+      function myFunction() {
+        let element = document.body;
+        element.classList.toggle("light-mode");
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@300&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
+  </head>
+  
+  <body>
+    
+    <nav>
+      <ul class="nav-bar">
+        <li class="nav-item"><a href="about.html">About</a></li>
+        <li class="nav-item"><a href="action.html">Take Action</a></li>
+        <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><button id="toggleBtn">Toggle Light/Dark Mode</button></li>
+      </ul>
+    </nav>
+    
+    <br>
+    
+    <header>
+      <h1>UNMASKING CYBERBULLYING:</h1>
+      <p class="subtitle">"Unmasking Cyberbullying," my mission is to educate, empower, and engage individuals to combat cyberbullying. </p>
+    </header>
+    
+    <main>
+      
+      <div class="flex-container">
+        
+        <div class="flex-item">
+          <img src="assets/bully1.jpeg" alt="Boy sitting on stairs looking at his phone filled with hateful comments">
+        </div>
+        
+        <div class="flex-item">
+              <video controls>
+              <source src="assets/cyber.mp4" type="video/mp4">
+            </video>
+            <p> <center>What is cyberbullying and how can you spot it?</center></p>
+        </div>
+        
+        <div class="flex-item">
+          <img src="assets/bully2.jpeg" alt="Animated girl infront of a computer with her head in her hands. Hateful emojis and comments all over.">
+        </div>
+        
+      </div>
+      
+      <hr>
+      
+      <h2 class="subtitle"> Break the Silence, Stop Cyber Violence! </h2> <br>
+      <p> Cyberbullying has far-reaching consequences, affecting the mental, emotional, and even physical well-being of its victims. It can lead to depression, anxiety, low self-esteem, and in extreme cases, even self-harm or suicide. By addressing cyberbullying, we strive to protect individuals from harm, ensure their right to a safe online experience, and foster a supportive and inclusive digital community.</p>
+      <br><br>
+      
+      <div class="genFact">
+        <p id="subtitle1"> Click Below To Learn Why Speaking Up Against Cyberbullying is Important:</p>
+		      <button id="factBtn">facts</button>
+
+        <p id="fact"></p>
+      </div> 
+    </main>
+  </body>
+</html>
