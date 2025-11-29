@@ -3,33 +3,45 @@
   <head>
     <title>Fighting Cyberbullying</title>
     <meta charset="utf-8" />
-	  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-	  <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-	  <!-- link the webpage's stylesheet -->
-	  <link rel="stylesheet" href="/style.css" />
+    <!-- style sheet -->
+    <link id="mainStylesheet" rel="stylesheet" href="styles-dark.css">
 
-	  <!-- link the webpage's JavaScript file -->
-	  <script src="/script.js" defer></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@300&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">     </head>
+
+    <!-- link the webpage's JavaScript file -->
+      <script src="/script.js" defer></script>
+      <script>
+        function myFunction() {
+          let element = document.body;
+          element.classList.toggle("light-mode");
+        }
+      </script>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@300&display=swap" rel="stylesheet">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
+    </head>
   
   <body>
+    <!-- navigation -->
     <nav>
       <ul class="nav-bar">
         <li class="nav-item"><a href="about.html">About</a></li>
         <li class="nav-item"><a href="action.html">Take Action</a></li>
         <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><button id="toggleBtn">Toggle Light/Dark Mode</button></li>
       </ul>
     </nav>
+    
     <br>
+    
     <header>
       <h1>TAKE ACTION</h1>
       <p class="subtitle"> Join us in our mission to unmask cyberbullying and create a kinder online world. <hr></p> 
@@ -39,17 +51,19 @@
       <p class="subtitle">Here's how you can take action: </p>
       <br>
       <ol>
-        <li><u><strong><strong>Educate Yourself:</strong></strong></u> Explore our comprehensive resources to learn more about cyberbullying, its impact, and prevention strategies.</li><br>
+        <li><u><strong>Educate Yourself:</strong></u> Explore our comprehensive resources to learn more about cyberbullying, its impact, and prevention strategies.</li><br>
   
-        <li><u><strong><strong>Share and Raise Awareness:</strong></strong></u> Use the power of social media to spread awareness about cyberbullying. Share our content, personal stories, and relevant statistics to start conversations and encourage others to take action.</li><br>
+        <li><u><strong>Share and Raise Awareness:</strong></u> Use the power of social media to spread awareness about cyberbullying. Share our content, personal stories, and relevant statistics to start conversations and encourage others to take action.</li><br>
   
-        <li><u><strong><strong>Support Victims:</strong></strong></u> Be a listening ear and provide support to those affected by cyberbullying. Share helpline numbers and resources to help them seek assistance.</li><br>
+        <li><u><strong>Support Victims:</strong></u> Be a listening ear and provide support to those affected by cyberbullying. Share helpline numbers and resources to help them seek assistance.</li><br>
   
-        <li><u><strong><strong>Advocate for Change:</strong></strong></u> Write to policymakers, school administrations, and technology companies, urging them to prioritize anti-cyberbullying policies, resources, and stricter enforcement.</li><br>
+        <li><u><strong>Advocate for Change:</strong></u> Write to policymakers, school administrations, and technology companies, urging them to prioritize anti-cyberbullying policies, resources, and stricter enforcement.</li><br>
   
-        <li><u><strong><strong>Organize Events:</strong></strong></u> Host community workshops, panel discussions, or film screenings to engage people in conversations about cyberbullying. Encourage empathy, digital literacy, and positive online behavior.</li> <br><hr>
+        <li><u><strong>Organize Events:</strong></u> Host community workshops, panel discussions, or film screenings to engage people in conversations about cyberbullying. Encourage empathy, digital literacy, and positive online behavior.</li> 
       </ol>
-      <br>
+
+      <br><hr>
+      
       <h3 style="font-size: 30px; font-weight: normal;"> <center>Together, let's unmask cyberbullying, empower victims, and create a more inclusive and compassionate online world. Join us in our fight against cyberbullying today!<br><br>
       <a href="https://cyberbullying.org/stories" style="color: #30BCED; font-size: 32px; font-weight: bold;"> Click Here to Share Your Story </a> </center> </h3>
     </main>

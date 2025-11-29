@@ -6,17 +6,17 @@
 }
 
 header {
-  padding-top: 50px;   
+  padding-top: 50px;
   padding-left: 30%;
   padding-right: 30%;
-  margin: 1px;         
+  margin: 1px;
 }
 
 main { 
-  padding-top: 25px;      
+  padding-top: 25px;
   padding-bottom: 50px;
   margin-left: 5%;
-  margin-right: 5%;          
+  margin-right: 5%;
 }
 
 body {
@@ -88,7 +88,7 @@ h1 {
 }
 
 ol {
-  color: #f8f8f8;
+  color: #1B1F3B;
   font-size: 25px;
   font-family: 'Anonymous Pro', monospace;
 }
@@ -127,7 +127,7 @@ hr {
 
 #factBtn {
   background: #8D3EA3;
-  color: #1B1F3B;
+  color: #f8f8f8;
   border-style: none;
   border-radius: 10px;
   letter-spacing: 1px;
@@ -142,7 +142,7 @@ hr {
 /* STYLE GENERATE A FACT KEY FEATURE */
 .genFact {
   border: solid 2px #8D3EA3;
-  color: #1B1F3B;
+  color: #f8f8f8;
   padding: 15px;
   margin-top: 30px;
   font-family: 'Anonymous Pro', monospace;
@@ -159,7 +159,7 @@ hr {
   font-size: 30px;
   text-align: center;
   line-height: 1.2em;
-  color: #1B1F3B;
+  color: #f8f8f8;
 }
 
 #subtitle1 {

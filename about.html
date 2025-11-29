@@ -6,40 +6,51 @@
 	  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 	  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-	  <!-- link the webpage's stylesheet -->
-	  <link rel="stylesheet" href="/style.css" />
+    <!-- style sheet -->
+    <link id="mainStylesheet" rel="stylesheet" href="styles-dark.css">
 
-	  <!-- link the webpage's JavaScript file -->
-	  <script src="/script.js" defer></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@300&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
-  </head>
+    <!-- link the webpage's JavaScript file -->
+      <script src="/script.js" defer></script>
+      <script>
+        function myFunction() {
+          let element = document.body;
+          element.classList.toggle("light-mode");
+        }
+      </script>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@300&display=swap" rel="stylesheet">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
+    </head>
   
   <body>
+    <!-- navigation -->
     <nav>
       <ul class="nav-bar">
         <li class="nav-item"><a href="about.html">About</a></li>
         <li class="nav-item"><a href="action.html">Take Action</a></li>
         <li class="nav-item"><a href="index.html">Home</a></li>
+        <li class="nav-item"><button id="toggleBtn">Toggle Light/Dark Mode</button></li>
       </ul>
     </nav>
+    
     <br>
+    
     <header>
       <h1>About Me</h1>
       <p class="subtitle"> Nice to Meet You </p>
     </header>
+    
     <main>
       <div id="intro">
         <p> Hi everyone! My name is Maya and I created this project during the Summer Self-Paced Program at Girls Who Code. I created a website against cyberbullying because I've personally experienced the devastating effects it can have on someone's life.</p>
       </div>
-      <img id="about" src="assets/me.png" alt="A photo of me posing smiling on a sunny day in Italy."> 
+      <img src="assets/me.png" alt="A photo of me posing smiling on a sunny day in Italy."> 
       <br>
       <p> Being a high school student, I've witnessed the immense power of social media and how it can be used as a tool for spreading hate and cruelty. It breaks my heart to see my peers, friends, and even strangers facing relentless harassment online. I wanted to do something about it, to create a platform where victims can find support, resources, and a community that understands their struggles.<br><br>
 

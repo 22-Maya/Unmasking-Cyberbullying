@@ -1,19 +1,15 @@
 function toggleStylesheet() {
-    const body = document.body;
     const stylesheet = document.getElementById('mainStylesheet');
 
-    // Toggle the dark-mode class on the body
-    body.classList.toggle('dark-mode');
+    // Check current stylesheet and toggle to the other one
+    if (stylesheet.href.includes('styles-dark.css')) {
+        stylesheet.href = 'styles-light.css';
+    } else {
+        stylesheet.href = 'styles-dark.css';
+    }
 
     // Log for debugging
-    console.log('Toggling stylesheet. Dark mode: ', body.classList.contains('dark-mode'));
-
-    // Toggle between light and dark mode stylesheets
-    if (body.classList.contains('dark-mode')) {
-        stylesheet.href = 'styles-dark.css';
-    } else {
-        stylesheet.href = 'styles-light.css';
-    }
+    console.log('Toggled stylesheet to: ', stylesheet.href);
 }
 
 const toggleBtn = document.getElementById('toggleBtn');
