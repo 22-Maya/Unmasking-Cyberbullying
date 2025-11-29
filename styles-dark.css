@@ -14,10 +14,10 @@ header {
 }
 
 main { 
-  padding-top: 25px;      
+  padding-top: 25px;
   padding-bottom: 50px;
   margin-left: 5%;
-  margin-right: 5%;          
+  margin-right: 5%;
 }
 
 body {
@@ -51,13 +51,8 @@ li.nav-item {
   font-size: 25px;
 }
 
-#mode {
-  display: inline;
-  float: right;
-  padding: 2px;
-  border-left: 1px solid #9D44B5;
-  font-family: 'Anonymous Pro';
-  font-size: 20px;
+li.nav-item.toggle-item {
+  margin-right: auto;
 }
 
 li.nav-item a {
@@ -205,20 +200,15 @@ video {
 }
 
 #toggleBtn {
-  background: transparent;
+  background: #1B1F3B;
   border: none;
-  color: #1B1F3B;
+  color: #f8f8f8;
   font-family: 'Anonymous Pro', monospace;
   font-size: 25px;
-  padding: 14px 16px;
+  padding: 12px 14px;
   letter-spacing: 1px;
   text-transform: uppercase;
   cursor: pointer;
   text-align: center;
-}
-
-#toggleBtn:hover {
-  background-color: #1B1F3B;
-  color: #30BCED;
-  font-weight: bold;
+  
 }

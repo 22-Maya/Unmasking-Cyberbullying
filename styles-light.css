@@ -50,6 +50,10 @@ li.nav-item {
   font-size: 25px;
 }
 
+li.nav-item.toggle-item {
+  margin-right: auto;
+}
+
 li.nav-item a {
   color: #f8f8f8;
   display: block;
@@ -159,7 +163,7 @@ hr {
   font-size: 30px;
   text-align: center;
   line-height: 1.2em;
-  color: #f8f8f8;
+  color: #1B1F3B;
 }
 
 #subtitle1 {
