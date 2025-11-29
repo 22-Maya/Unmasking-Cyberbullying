@@ -51,6 +51,15 @@ li.nav-item {
   font-size: 25px;
 }
 
+#mode {
+  display: inline;       
+  float: right;           
+  padding: 2px;
+  border-left: 1px solid #9D44B5;
+  font-family: 'Anonymous Pro';
+  font-size: 20px;
+}
+
 li.nav-item a {
   color: #1B1F3B;
   display: block;

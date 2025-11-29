@@ -3,28 +3,23 @@ function toggleStylesheet() {
 
     // Check current stylesheet and toggle to the other one
     if (stylesheet.href.includes('styles-dark.css')) {
-        stylesheet.href = 'styles-light.css';
+        stylesheet.href = 'styles-light.css?v=4';
         localStorage.setItem('theme', 'light');
     } else {
-        stylesheet.href = 'styles-dark.css';
+        stylesheet.href = 'styles-dark.css?v=4';
         localStorage.setItem('theme', 'dark');
     }
 }
 
 // Load saved theme preference on page load
-function loadTheme() {
+(function loadTheme() {
     const savedTheme = localStorage.getItem('theme');
     const stylesheet = document.getElementById('mainStylesheet');
     
     if (savedTheme === 'light') {
-        stylesheet.href = 'styles-light.css';
-    } else {
-        stylesheet.href = 'styles-dark.css';
+        stylesheet.href = 'styles-light.css?v=4';
     }
-}
-
-// Run on page load
-loadTheme();
+})();
 
 const toggleBtn = document.getElementById('toggleBtn');
 if (toggleBtn) {
