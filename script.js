@@ -1,12 +1,13 @@
+//toggle light mode or dark mode button
 function toggleStylesheet() {
     const stylesheet = document.getElementById('mainStylesheet');
 
     // Check current stylesheet and toggle to the other one
     if (stylesheet.href.includes('styles-dark.css')) {
-        stylesheet.href = 'styles-light.css?v=4';
+        stylesheet.href = 'styles-light.css?v=6';
         localStorage.setItem('theme', 'light');
     } else {
-        stylesheet.href = 'styles-dark.css?v=4';
+        stylesheet.href = 'styles-dark.css?v=6';
         localStorage.setItem('theme', 'dark');
     }
 }
@@ -17,7 +18,7 @@ function toggleStylesheet() {
     const stylesheet = document.getElementById('mainStylesheet');
     
     if (savedTheme === 'light') {
-        stylesheet.href = 'styles-light.css?v=4';
+        stylesheet.href = 'styles-light.css?v=6';
     }
 })();
 
@@ -26,6 +27,7 @@ if (toggleBtn) {
   toggleBtn.addEventListener('click', toggleStylesheet);
 }
 
+// fact list button
 var factList = [
   "Empowering Victims: Speaking up against cyberbullying helps empower victims and lets them know they are not alone. By showing support and standing up against cyberbullying, we provide a sense of solidarity and encourage victims to seek help, report incidents, and take steps towards healing and recovery.", /*0*/
  "Creating Awareness: Speaking up raises awareness about the prevalence and harmful effects of cyberbullying. It helps educate individuals about the different forms of cyberbullying, the impact it can have on mental health, and the importance of fostering a safe and respectful online environment. Increased awareness can lead to proactive measures and support systems to prevent and combat cyberbullying.", /*1*/

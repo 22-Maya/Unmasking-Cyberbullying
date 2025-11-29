@@ -30,21 +30,21 @@ body {
 
 ul.nav-bar {
   background-color: #8D3EA3;
-  border:1px solid #f8f8f8;
+  border: 1px solid #f8f8f8;
   list-style-type: none;
   margin: 0;
   padding: 0;
-  overflow: hidden;
   position: fixed;
   top: 0;
   width: 100%;
   z-index: 1000;
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  align-items: center;
 }
 
 li.nav-item {
-  border-left: 1px solid #8D3EA3;
-  display: inline;       
-  float: right;           
   padding: 5px;
   font-family: 'Anonymous Pro', monospace;
   font-size: 25px;

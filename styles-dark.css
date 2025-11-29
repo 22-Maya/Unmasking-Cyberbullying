@@ -7,10 +7,10 @@
 /* styles-dark.css */
 
 header {
-  padding-top: 50px;   
+  padding-top: 50px;
   padding-left: 30%;
   padding-right: 30%;
-  margin: 1px;         
+  margin: 1px;
 }
 
 main { 
@@ -33,27 +33,27 @@ ul.nav-bar {
   list-style-type: none;
   margin: 0;
   padding: 0;
-  overflow: hidden;
   background-color: #9D44B5;
   position: fixed;
   top: 0;
   width: 100%;
-  border:1px solid #1B1F3B;
+  border: 1px solid #1B1F3B;
   z-index: 1000;
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  align-items: center;
 }
 
 li.nav-item {
-  display: inline;       
-  float: right;           
   padding: 5px;
-  border-left: 1px solid #9D44B5;
   font-family: 'Anonymous Pro', monospace;
   font-size: 25px;
 }
 
 #mode {
-  display: inline;       
-  float: right;           
+  display: inline;
+  float: right;
   padding: 2px;
   border-left: 1px solid #9D44B5;
   font-family: 'Anonymous Pro';
