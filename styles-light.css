@@ -195,8 +195,21 @@ video {
   z-index: 1; 
 }
 
-button{
+#toggleBtn {
+  background: transparent;
+  border: none;
+  color: #f8f8f8;
+  font-family: 'Anonymous Pro', monospace;
+  font-size: 25px;
+  padding: 14px 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
   cursor: pointer;
-  border: 1px solid #555;
   text-align: center;
+}
+
+#toggleBtn:hover {
+  background-color: #f8f8f8;
+  color: #129CCE;
+  font-weight: bold;
 }
